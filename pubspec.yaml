@@ -1,0 +1,36 @@
+name: bisindo_app
+description: A new Flutter project.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.2
+
+  # Kamera
+  camera: ^0.10.5+5
+
+  # TensorFlow Lit
+  tflite_v2: ^1.0.0
+
+  # Ambil gambar dari galeri / kamera
+  image_picker: ^0.8.9
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/model_bisindo_fix.tflite
+    - assets/labels.txt
